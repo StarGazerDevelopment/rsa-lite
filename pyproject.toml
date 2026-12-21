@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rsa-lite"
+version = "1.0.0"
+description = "Zero-dependency textbook RSA: Miller-Rabin keygen, chunked encrypt/decrypt, SHA-256 sign/verify, JSON keys, CLI (stdlib only, educational)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+rsa-lite = "rsa_lite.rsa:main"
